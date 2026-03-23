@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Smithfield Editorial | Coffee &amp; Bakery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#390b05",
+              "background": "#fcf9f4",
+              "on-primary-fixed": "#281810",
+              "surface-dim": "#dcdad5",
+              "on-primary-container": "#aa9084",
+              "tertiary-fixed-dim": "#ffb4a7",
+              "surface-tint": "#705a4f",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "secondary-fixed-dim": "#bccbb2",
+              "surface-container-highest": "#e5e2dd",
+              "secondary-fixed": "#d8e7cd",
+              "outline": "#81756f",
+              "surface-bright": "#fcf9f4",
+              "tertiary": "#360904",
+              "primary-fixed-dim": "#dec1b3",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed": "#131f0e",
+              "error": "#ba1a1a",
+              "primary": "#25160e",
+              "on-secondary-fixed-variant": "#3e4a37",
+              "surface-variant": "#e5e2dd",
+              "surface": "#fcf9f4",
+              "on-surface": "#1c1c19",
+              "tertiary-fixed": "#ffdad4",
+              "secondary": "#55624d",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-container": "#596752",
+              "inverse-primary": "#dec1b3",
+              "surface-container-low": "#f6f3ee",
+              "on-tertiary-fixed-variant": "#71352b",
+              "on-surface-variant": "#4f4540",
+              "tertiary-container": "#521d15",
+              "secondary-container": "#d6e4ca",
+              "outline-variant": "#d3c3bd",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-container-high": "#ebe8e3",
+              "surface-container": "#f0ede8",
+              "primary-fixed": "#fbdcce",
+              "on-background": "#1c1c19",
+              "primary-container": "#3c2a21",
+              "inverse-on-surface": "#f3f0eb",
+              "on-primary-fixed-variant": "#574238",
+              "inverse-surface": "#31302d",
+              "on-tertiary-container": "#cf8174",
+              "on-secondary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-subtle {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-md flex justify-between items-center px-8 py-6 max-w-full mx-auto">
+<div class="text-xl font-serif font-bold text-stone-900 dark:text-stone-100 tracking-tighter">
+            The Smithfield Editorial
+        </div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="text-stone-500 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors font-label uppercase tracking-widest text-xs" href="#brew">The Brew</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors font-label uppercase tracking-widest text-xs" href="#oven">From Oven</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors font-label uppercase tracking-widest text-xs" href="#story">Our Story</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors font-label uppercase tracking-widest text-xs" href="#find">Find Us</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-sm font-label uppercase tracking-widest text-xs hover:opacity-80 transition-opacity duration-400">
+            Order Now
+        </button>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 px-8 lg:px-24 overflow-hidden">
+<div class="grid lg:grid-cols-2 gap-12 items-center w-full">
+<div class="z-10">
+<span class="font-label uppercase tracking-[0.2em] text-on-surface-variant text-xs mb-6 block">Est. Dublin 7</span>
+<h1 class="font-headline text-6xl md:text-8xl lg:text-[7rem] leading-[0.9] text-primary mb-8 -ml-1">
+                        The Smithfield Editorial: <span class="italic font-light">Coffee, Pastries, and Community.</span>
+</h1>
+<div class="flex flex-col md:flex-row gap-6 items-start md:items-center">
+<a class="bg-primary text-on-primary px-10 py-5 rounded-sm font-label uppercase tracking-widest text-sm inline-flex items-center gap-2" href="#brew">
+                            View Menu
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<p class="max-w-xs text-on-surface-variant font-body leading-relaxed">
+                            Crafting a sensory dialogue between Dublin's industrial heritage and modern artisanal baking.
+                        </p>
+</div>
+</div>
+<div class="relative h-[600px] lg:h-[800px] -mr-8 lg:-mr-24">
+<img alt="Specialty Coffee and Croissant" class="w-full h-full object-cover rounded-none grayscale-[20%] contrast-[1.1]" data-alt="Close up of specialty coffee latte and golden flaky croissant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn--MvCZ_7uakvcmA2ti0WWG79DRXng4O3aLkoDDkiQrg9Pd8pK9bKTtt6NDT-OIMCjWW3rNTNhPBpmwnqS2QINAytOWDZB7jJ2u-bYkorSe_CsEpMsUikZpTjcMG1wGzInon8TmTU77CH8_cDh_fLOY_dorMy9vkz17yVcY1nmsuph3-JVMvA3FHFhxdM7It3GB5EjFNZJLUTakCPSUHvih_4HwzBtrzyFZ9ZI4em9HGp02yP3-Yznm472qD0dFElV9z60oWeQPE"/>
+<div class="absolute bottom-12 -left-12 bg-surface-container-low p-8 hidden lg:block border-l-4 border-primary">
+<p class="font-headline italic text-2xl text-primary">"The best batch brew in D7, hands down."</p>
+<p class="font-label text-xs uppercase tracking-widest mt-2">— The Dublin Journal</p>
+</div>
+</div>
+</div>
+</section>
+<!-- The Brew (Menu) -->
+<section class="py-24 px-8 lg:px-24 bg-surface-container-low" id="brew">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-20 gap-8">
+<h2 class="font-headline text-5xl md:text-7xl text-primary">The Brew</h2>
+<p class="font-label text-xs uppercase tracking-[0.3em] text-on-surface-variant max-w-sm leading-loose">
+                        Sourced responsibly. Roasted deeply. Served precisely at our Smithfield workshop.
+                    </p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-16 gap-y-24">
+<!-- Espresso -->
+<div>
+<div class="font-label uppercase tracking-[0.2em] text-on-tertiary-fixed-variant text-[10px] mb-8 flex items-center gap-2">
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+                            CORE ESPRESSO
+                        </div>
+<ul class="space-y-12">
+<li class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline text-2xl text-primary group-hover:italic transition-all">Black</h3>
+<span class="font-body text-on-surface-variant">3.4</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Double shot espresso or Americano. Notes of cocoa &amp; cherry.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline text-2xl text-primary group-hover:italic transition-all">White</h3>
+<span class="font-body text-on-surface-variant">3.8</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Flat white, Latte or Cappuccino. Velvety steamed local milk.</p>
+</li>
+</ul>
+</div>
+<!-- Filter -->
+<div>
+<div class="font-label uppercase tracking-[0.2em] text-on-tertiary-fixed-variant text-[10px] mb-8 flex items-center gap-2">
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+                            FILTER &amp; SLOW
+                        </div>
+<ul class="space-y-12">
+<li class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline text-2xl text-primary group-hover:italic transition-all">Batch Brew</h3>
+<span class="font-body text-on-surface-variant">3.5</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Rotating single origin. Current: Ethiopia Guji, washed.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline text-2xl text-primary group-hover:italic transition-all">V60 Pour Over</h3>
+<span class="font-body text-on-surface-variant">5.2</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Hand-poured precision. Highlighted terroir &amp; acidity.</p>
+</li>
+</ul>
+</div>
+<!-- Specials -->
+<div class="bg-surface-container-highest p-8 -m-4">
+<div class="font-label uppercase tracking-[0.2em] text-on-tertiary-fixed-variant text-[10px] mb-8 flex items-center gap-2">
+<span class="w-8 h-[1px] bg-outline-variant"></span>
+                            SEASONAL EDIT
+                        </div>
+<ul class="space-y-12">
+<li class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline text-2xl text-primary group-hover:italic transition-all">Iced Pistachio</h3>
+<span class="font-body text-on-surface-variant">4.8</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">House-made nut paste, espresso, oat milk.</p>
+</li>
+<li class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline text-2xl text-primary group-hover:italic transition-all">Tonic Espresso</h3>
+<span class="font-body text-on-surface-variant">4.5</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Artisan tonic, orange zest, espresso float.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- From the Oven -->
+<section class="py-32 px-8 lg:px-24" id="oven">
+<div class="flex flex-col items-center mb-24">
+<span class="font-label uppercase tracking-[0.4em] text-on-tertiary-fixed-variant text-xs mb-4">The Bakery</span>
+<h2 class="font-headline text-6xl md:text-8xl text-center text-primary leading-none">From the Oven</h2>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Bento Item 1 (Wide) -->
+<div class="lg:col-span-2 group relative overflow-hidden bg-surface-container-low h-[400px]">
+<img alt="Signature Sourdough" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="Rustic sourdough bread loaves on a wooden shelf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBilVvJ1y0ciPA1lex05tdKchTxYJQQ6aO2PF5lX8BXS29k6GD8LWon5TMyRkC6C-gmh2WV_hXmn5KZ3etxBiRKSegClwhsNMewYSTrSGxQCBbuX8Wf7JQtjuxu-_DLgZYdt7RfWDA3JsVnYu3N3yXoZ_TjsMwZJhDXWpxwfWev3WREl8s1pTIuX38LE-E4t9lBOk9KGu2dVDfTRHJ__lO50sAL2424m9U1Lz18-X_sLx6mkypaRrfp_CXLmt8LXPw0joI0wy080Qc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-8 text-white">
+<span class="font-label text-[10px] uppercase tracking-widest mb-2 text-white/70">DAILY AT 07:00</span>
+<h3 class="font-headline text-3xl mb-2">Signature Sourdough</h3>
+<p class="text-sm font-light max-w-xs text-white/80">36-hour fermentation using organic flour from local mills.</p>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="group relative overflow-hidden bg-surface-container-low h-[400px]">
+<img alt="Almond Croissant" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale-[40%]" data-alt="Detailed view of a dusted almond croissant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBON03ExghhYxQzJSe7RRKszrXgds8VvuUb6mbYrGYGkLZpv7rmApP2v4_W4aXCQccD6xHhmeRjfeNch4qSHSw1Mv13hSi5_zo3l8loVhQ9qboilK5VBrMKHVskDbmnefXAJS8JJGpKKyLdn96kTYJXKP_csxFpCq7Zx2NbEqVfUPfy1fJ_rkeFzDXs3YFfu0IVKOTfR0ndCownLGKUF911VB1N5D_MzzRlDYkj0PG9B_NZi-x1lkSS444Yx2inXT1A6cDHlmq1vhI"/>
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="bg-surface p-4 inline-block">
+<h3 class="font-headline text-xl text-primary">Twice-Baked Almond</h3>
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] font-label px-2 py-0.5 mt-2 inline-block">BEST SELLER</span>
+</div>
+</div>
+</div>
+<!-- Bento Item 3 -->
+<div class="group relative overflow-hidden bg-surface-container-low h-[400px]">
+<img alt="Seasonal Tart" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale-[20%]" data-alt="Fruit tart with fresh berries and cream" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm5UliU5d2aPchAXN8KDqSeedQ761I9ccSXQHLDFv8PPtD9Q_GnRayqlTI9uaLMtFuN3zP28mUkJVcfkMfrf4lnGnk3hZBkY6ajW6Xt0fb-RgUulxxndk71eNQVV_Tf3O2aqgEaWBvVjDlHxHrYpiUSvL2_WuQwKE9MD7QTlUt3SL0YKBAygZrWbP1TG5tPP8w1HZ4wA6dJczd-Zus8XbOnR7DJH-RvJEpQ4Fzn3RdRrQxychPBmH_zDogufQS4RsVjWrG0qW61lQ"/>
+<div class="absolute top-6 right-6 flex flex-col gap-2">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-label px-3 py-1 uppercase tracking-widest">SEASONAL</span>
+</div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="font-headline text-2xl text-white text-shadow-subtle">Summer Berry Galette</h3>
+</div>
+</div>
+</div>
+<div class="mt-20 flex justify-center">
+<button class="border border-outline-variant px-12 py-5 font-label uppercase tracking-widest text-xs hover:bg-primary hover:text-on-primary transition-all duration-400">
+                    Explore Today's Selection
+                </button>
+</div>
+</section>
+<!-- Our Story -->
+<section class="py-32 px-8 lg:px-24 bg-surface text-on-surface overflow-hidden" id="story">
+<div class="grid lg:grid-cols-2 gap-24 items-center">
+<div class="order-2 lg:order-1">
+<div class="relative">
+<img alt="Smithfield Square" class="w-full aspect-[4/5] object-cover rounded-none" data-alt="Modern architecture of Smithfield Dublin at golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7JzJ6plga21XVHtP82_ROQw7gKjrl5qc9qKN1_27084_S9ACxZzb2XRm3OAa9hScWWwu_u5JHpDD-hGqdfDDCOgfiMP2eo9iygGTvUZk0x7-AT8BDig8gqWsboRgAsw83KBSl4lbv4w4Ou1_EKA9E_5sUd_j32ZBikp9u_Yr6u580arGv6rm0ClYRSWPN78E2J7mjUO1NqV-nDI1xIfS3-W8gksiwa37NkO480NcwlMFLlMW2GIwXrWP410tbpQ-vx8S8YQHvLgw"/>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-primary p-6 flex items-center justify-center text-center">
+<p class="font-headline text-white text-xl leading-snug">Designed for the Dublin 7 Soul.</p>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<span class="font-label uppercase tracking-[0.4em] text-on-surface-variant text-xs mb-8 block">THE ROOTS</span>
+<h2 class="font-headline text-5xl md:text-7xl text-primary mb-12 leading-[1.1]">
+                        Rooted in the industrial charm of Smithfield.
+                    </h2>
+<div class="space-y-8 text-on-surface-variant font-body text-lg leading-relaxed">
+<p>
+                            What started as a shared passion for the ritual of morning coffee between two friends has evolved into The Smithfield Editorial. We aren't just a bakery; we are a curation of Dublin's best seasonal flavors.
+                        </p>
+<p>
+                            Our space was once an old cobbler’s workshop. Today, it smells of roasted beans and warm yeast. We believe in the slow way—the long fermentation, the precise pour, the conversation that happens when you're not in a rush.
+                        </p>
+<div class="pt-8 flex items-center gap-4">
+<span class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest flex-shrink-0">
+<img alt="Founder" class="w-full h-full object-cover" data-alt="Portrait of a young male entrepreneur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4aNVOvxXBA5Rbz1F3srQ0UE7GNWPqm1yF06oz4zPcVTOWrgsYqjL28QNZmlJx9JiW9ZtaUbcG98fnlwEDJZlDLoE1r82Lg3sfccsiuxrjq17AK3GwMqt_EGo0XRTg_yH4vkNhyzLwkEKHyHzjsLhzeBVEwQWzXzUMew9FM6naWrlwwMgOjYx6oHP8xHS4HejyBlm0EfAo9FGqY7pbSAnpxiuCLAbKBXfH2f_qTTa054hAJr5Fn5eNp56vZPKDjoZtztMRTJA7KX0"/>
+</span>
+<span class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest flex-shrink-0 -ml-8 border-2 border-surface">
+<img alt="Founder" class="w-full h-full object-cover" data-alt="Portrait of a young female entrepreneur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxdQT9I1rzzyxmgiJ8dwxdqnLUC80ebGuSphFCQYi-9PC-g24I5ARJ4glsEsoYOAKNc52J559xuGk7ccZZq1014rymNcLwGiR6zdmpVg3jSw4US0cVivJEtFc4oKoHz2Mv2f1rzJcZrrBYWBj8-wI4f3RpQhtFSVBgn-EIVhQopqB4UOElq8yhfBxJgNRnG8SorYIm2SpzgPYV_0QQL33vsWjPnO1ncqZnFE9FsIuTJPDw6ZmPjP3m48W7GPAqd9yCyc6ieNLY-zQ"/>
+</span>
+<p class="font-label text-xs uppercase tracking-widest text-primary">— SEAN &amp; ELENA, FOUNDERS</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Find Us -->
+<section class="py-32 px-8 lg:px-24 bg-surface-container-lowest" id="find">
+<div class="grid lg:grid-cols-12 gap-12">
+<div class="lg:col-span-4">
+<h2 class="font-headline text-5xl text-primary mb-12">Find Us</h2>
+<div class="space-y-12">
+<div>
+<h4 class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-4">LOCATION</h4>
+<p class="font-body text-xl">14 Haymarket Street<br/>Smithfield, Dublin 7<br/>D07 K3Y2</p>
+</div>
+<div>
+<h4 class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-4">HOURS</h4>
+<ul class="space-y-2 font-body">
+<li class="flex justify-between max-w-xs"><span>Mon - Fri</span> <span class="text-on-surface-variant">07:30 — 17:00</span></li>
+<li class="flex justify-between max-w-xs"><span>Saturday</span> <span class="text-on-surface-variant">08:30 — 18:00</span></li>
+<li class="flex justify-between max-w-xs"><span>Sunday</span> <span class="text-on-surface-variant">09:00 — 16:00</span></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant mb-4">CONTACT</h4>
+<p class="font-body text-xl mb-2">hello@smithfieldeditorial.ie</p>
+<p class="font-body text-xl">+353 1 234 5678</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-8 h-[600px] bg-surface-container relative">
+<div class="absolute inset-0 grayscale contrast-[1.2] opacity-80">
+<!-- Simplified Map Representation -->
+<div class="w-full h-full bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<img alt="Map Area" class="w-full h-full object-cover" data-location="Dublin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2Xqso4kPfrH-Gosul12pCuAEe-5inSmEW64xUzHxJb6r0q2Z_Wn7bzISVVeIZSigiQrf9sOzGuGn4DTI_9BH5SbwEA1xsE2cvV3y3QI0JxXdBDucr68PlPNtzv07vC8yD_VqsUiWGf5TI6C2d8oYRyXCk6hbwuX4RQOUkibo-f8rUETOwUKcl2udjw1qr50dxLIth7UfPSaH87keelrr8aEUKluK-qWtP-wSrPooAm6dT8OeJ7YIN1M5VvYiuH1HBF-lkfYVc5Eo"/>
+<div class="absolute w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-8 right-8 bg-surface p-6 shadow-sm border border-outline-variant/10">
+<p class="font-label text-[10px] uppercase tracking-widest mb-2">SAY HELLO</p>
+<div class="flex gap-6">
+<a class="font-body text-sm hover:text-on-tertiary-fixed-variant transition-colors" href="#">Instagram</a>
+<a class="font-body text-sm hover:text-on-tertiary-fixed-variant transition-colors" href="#">TikTok</a>
+<a class="font-body text-sm hover:text-on-tertiary-fixed-variant transition-colors" href="#">Substack</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 bg-stone-100 dark:bg-stone-950 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-serif italic text-stone-900 dark:text-stone-100">
+            The Smithfield Editorial
+        </div>
+<div class="font-sans text-sm Manrope text-stone-500 dark:text-stone-400">
+            © 2024 The Smithfield Editorial. Crafted in Dublin 7.
+        </div>
+<div class="flex gap-8">
+<a class="font-sans text-sm Manrope text-stone-500 dark:text-stone-400 hover:text-stone-700 dark:hover:text-stone-300 transition-all duration-400" href="#">Instagram</a>
+<a class="font-sans text-sm Manrope text-stone-500 dark:text-stone-400 hover:text-stone-700 dark:hover:text-stone-300 transition-all duration-400" href="#">Contact</a>
+<a class="font-sans text-sm Manrope text-stone-500 dark:text-stone-400 hover:text-stone-700 dark:hover:text-stone-300 transition-all duration-400" href="#">Privacy</a>
+</div>
+</footer>
+</body></html>
